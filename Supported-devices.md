@@ -23,6 +23,7 @@ In epkowa_ip.c:
   {0x012e, "libesint7A"},	/* GT-F670 / Perfection V200 */
   {0x083f, "libesint7E"},	/* Stylus CX4300/CX4400/CX5500/CX5600/DX4400 */
 ```
-These are the models that require proprietary 32-bit firmware.
-I suppose there are some newer Epson models that work with just Epkowa backend and don't need specific firmware. Probably it has sense to try to install just 64-bit ver of libsane-epkowa.so. I'll check if such already exists and provide a 64-bit ver if needed later as it seems i've already managed to compile its sources in 64-bit env.
+These are the models that require proprietary 32-bit firmware.  
+
+P.S. I suppose there are some newer Epson models that work with just Epkowa backend and don't need specific firmware. Probably it has sense to try to install just 64-bit ver of libsane-epkowa.so. I'll check if such already exists and provide a 64-bit ver if needed later as it seems i've already managed to compile its sources in 64-bit env.
 
