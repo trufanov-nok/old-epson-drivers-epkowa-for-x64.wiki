@@ -53,3 +53,5 @@ If it's fine now you shall instruct 64-bit SANE to look for scanners over net. I
 
 That's it. Save the config and try any 64-bit SANE frontend. I prefer KDE's Skanlite. You also may try `xsane` which is a part of `xsane` package.
 
+
+P.S. Note: my device take some time to worm up with this native driver. But it works fast enough after that. Fater than with plustek. Also in your backend may appear model specific "Wait for key" option and it may be turned on by default. If it so, your scanner will do nothing after receiving command until you press and hold a hardware button on it for a while. Make sure you disable this option before scanning or you'll wait device for readiness forever.
