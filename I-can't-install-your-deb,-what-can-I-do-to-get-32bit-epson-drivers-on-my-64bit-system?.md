@@ -30,12 +30,12 @@ Make sure it works:
 
 >  Options:
 
->   -a, --alone[=user]    run standalone and fork in background as `user'   
+>   -a, --alone[=user]    run standalone and fork in background as \`user'   
 >   -d, --debug[=level]   run foreground with output to stdout   
->                         and debug level `level' (default is 2)   
+>                         and debug level \`level' (default is 2)   
 >   -s, --syslog[=level]  run foreground with output to syslog   
->                         and debug level `level' (default is 2)   
->   -b, --bind=addr       bind address `addr'   
+>                         and debug level \`level' (default is 2)   
+>   -b, --bind=addr       bind address \`addr'   
 >   -h, --help            show this help message and exit   
 
 Now get your 64-bit _sane-utils_ back:
@@ -124,7 +124,7 @@ B. `saned32@.service` with following content:
 > StandardOutput=syslog   
 > StandardError=syslog   
 > Environment=SANE_CONFIG_DIR=/etc/sane.d   
-> # Environment=SANE_CONFIG_DIR=/etc/sane.d SANE_DEBUG_DLL=255   
+> \# Environment=SANE_CONFIG_DIR=/etc/sane.d SANE_DEBUG_DLL=255   
 
 > [Install]   
 > Also=saned**32**.socket   
