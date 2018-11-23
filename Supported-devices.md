@@ -25,5 +25,5 @@ In epkowa_ip.c:
 ```
 These are the models that require proprietary 32-bit firmware.  
 
-P.S. I suppose there are some newer Epson models that work with just Epkowa backend and don't need specific firmware. Probably it has sense to try to install just 64-bit ver of libsane-epkowa.so. I'll check if such already exists and provide a 64-bit ver if needed later as it seems i've already managed to compile its sources in 64-bit env.
+P.S. I suppose there are some newer Epson models that work with just Epkowa backend and don't need specific firmware lib. In this case you just need a 64-bit `libsane-epkowa.so`. Google for `sane-backends-iscan-1.0.25-7.mga7.x86_64.rpm` or something like that.
 
